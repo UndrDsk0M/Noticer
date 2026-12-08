@@ -104,3 +104,7 @@ Use Noticer responsibly — primarily for education, security research, or self-
 ## 📄 License
 
 Include your license here (MIT, GPL, etc.). If none yet, consider adding one so others know how they’re allowed to use your code.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
